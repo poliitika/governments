@@ -1,0 +1,105 @@
+{
+  "country_code": "ee",
+  "sources": [
+    "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+    "https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis",
+    "https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/"
+  ],
+  "retrieved_on": "2026-12-17",
+  "governments": {
+    "ee:government:35": {
+      "start_date": "1992-01-30",
+      "end_date": "1992-10-22",
+      "flags": [
+        {
+          "checked_on": "2026-12-17",
+          "comment": "The archive reports 668 days, but its dates span 267 days inclusive. We retain the dates, which match the adjacent handovers, pending clarification of the duration.",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+        }
+      ]
+    },
+    "ee:government:36": {
+      "start_date": "1992-10-22",
+      "end_date": "1994-11-08"
+    },
+    "ee:government:37": {
+      "start_date": "1994-11-08",
+      "end_date": "1995-04-17"
+    },
+    "ee:government:38": {
+      "start_date": "1995-04-17",
+      "end_date": "1995-11-06"
+    },
+    "ee:government:39": {
+      "start_date": "1995-11-06",
+      "end_date": "1997-03-17"
+    },
+    "ee:government:40": {
+      "start_date": "1997-03-17",
+      "end_date": "1999-03-25"
+    },
+    "ee:government:41": {
+      "start_date": "1999-03-25",
+      "end_date": "2002-01-28"
+    },
+    "ee:government:42": {
+      "start_date": "2002-01-28",
+      "end_date": "2003-04-10"
+    },
+    "ee:government:43": {
+      "start_date": "2003-04-10",
+      "end_date": "2005-04-13"
+    },
+    "ee:government:44": {
+      "start_date": "2005-04-13",
+      "end_date": "2007-04-05"
+    },
+    "ee:government:45": {
+      "start_date": "2007-04-05",
+      "end_date": "2011-04-06"
+    },
+    "ee:government:46": {
+      "start_date": "2011-04-06",
+      "end_date": "2014-03-26"
+    },
+    "ee:government:47": {
+      "start_date": "2014-03-26",
+      "end_date": "2015-04-09"
+    },
+    "ee:government:48": {
+      "start_date": "2015-04-09",
+      "end_date": "2016-11-23"
+    },
+    "ee:government:49": {
+      "start_date": "2016-11-23",
+      "end_date": "2019-04-29"
+    },
+    "ee:government:50": {
+      "start_date": "2019-04-29",
+      "end_date": "2021-01-26"
+    },
+    "ee:government:51": {
+      "start_date": "2021-01-26",
+      "end_date": "2022-07-18"
+    },
+    "ee:government:52": {
+      "start_date": "2022-07-18",
+      "end_date": "2023-04-17"
+    },
+    "ee:government:53": {
+      "start_date": "2023-04-17",
+      "end_date": "2024-07-23",
+      "flags": [
+        {
+          "checked_on": "2026-12-17",
+          "comment": "The archive reports 454 days, but its dates span 464 days inclusive. We retain the dates, which match the adjacent handovers, pending clarification of the duration.",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+        }
+      ]
+    },
+    "ee:government:54": {
+      "start_date": "2024-07-23",
+      "end_date": null
+    }
+  }
+}
