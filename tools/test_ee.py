@@ -67,4 +67,8 @@ class EstonianGovernmentTest(unittest.TestCase):
                 for partner in period['partners']:
                     if 'party_id' in partner:
                         with self.subTest(cabinet=key, party=partner['name']):
-                            self.assertIn(partner['party_id'], parties)
+                            party = parties[partner['party_id']]
+                            if 'registered_on' in party:
+                                self.assertLessEqual(party['registered_on'], period['start_date'])
+                            if 'deregistered_on' in party:
+                                self.assertLess(period['start_date'], party['deregistered_on'])
