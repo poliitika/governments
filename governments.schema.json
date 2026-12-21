@@ -1,12 +1,15 @@
 {
   "$schema": "https://json-schema.org/draft/2020-12/schema",
-  "title": "National governments and their dates in office",
+  "title": "National governments, dates in office and governing parties",
+  "$defs": {
+    "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+  },
   "type": "object",
   "additionalProperties": false,
   "required": ["country_code", "sources", "retrieved_on", "governments"],
   "properties": {
     "country_code": {"type": "string", "pattern": "^[a-z]{2}$", "description": "Lowercase ISO 3166-1 alpha-2 code."},
-    "sources": {"type": "array", "minItems": 1, "items": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}},
+    "sources": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/source"}},
     "retrieved_on": {"type": "string", "format": "date"},
     "governments": {
       "type": "object",
@@ -27,10 +30,38 @@
               "additionalProperties": false,
               "required": ["checked_on", "comment", "source"],
               "properties": {
-                "field": {"enum": ["start_date", "end_date"]},
+                "field": {"enum": ["start_date", "end_date", "coalitions"]},
                 "checked_on": {"type": "string", "format": "date"},
                 "comment": {"type": "string", "pattern": "\\S"},
-                "source": {"type": "string", "format": "uri", "pattern": "^https://[^/\\s]+"}
+                "source": {"$ref": "#/$defs/source"}
+              }
+            }
+          },
+          "coalitions": {
+            "description": "Governing partners at cabinet entry and each subsequent change, in date order. Omit if unknown.",
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "additionalProperties": false,
+              "required": ["start_date", "partners", "sources"],
+              "properties": {
+                "start_date": {"type": "string", "format": "date"},
+                "partners": {
+                  "type": "array",
+                  "minItems": 1,
+                  "uniqueItems": true,
+                  "items": {
+                    "type": "object",
+                    "additionalProperties": false,
+                    "required": ["name"],
+                    "properties": {
+                      "name": {"type": "string", "pattern": "\\S"},
+                      "party_id": {"type": "string", "pattern": "^[a-z]{2}:reg:[a-zA-Z0-9][a-zA-Z0-9.-]*$"}
+                    }
+                  }
+                },
+                "sources": {"type": "array", "minItems": 1, "uniqueItems": true, "items": {"$ref": "#/$defs/source"}}
               }
             }
           },

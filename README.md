@@ -14,6 +14,14 @@ Cabinets 35–54 took office from 1992 onward, including the transitional cabine
 - `end_date` is the handover date and equals the successor's start in this series. The dates do not specify an hour. `null` means no end was known at retrieval.
 - To update, check the archive's `astus ametisse` dates against each successor and verify the latest cabinet separately. Do not copy printed durations: those for cabinets 35 and 53 conflict with their dates. Do not use page modification dates as cabinet dates.
 
+## Governing partners
+
+The optional `coalitions` array records the full set of governing partners at cabinet entry and each subsequent change. A one-party government has one partner; absence of `coalitions` means no verified history here. A reshuffle or a new agreement with unchanged partners does not start a new period.
+
+Each period starts on `start_date` and runs up to, but not including, the next period's start or the cabinet handover. For an open cabinet, the snapshot says nothing beyond `retrieved_on`. Use `partners[].name` for the historical label and `party_id`, when present, for a [legal entity](https://github.com/poliitika/parties). A missing ID does not imply a modern successor. Order has no political meaning. Participation does not establish a parliamentary majority or any individual's membership.
+
+Run `python3 -B -m unittest discover -s tools` to check dates, sources and partner changes. The party link check runs when `parties` is checked out alongside this repository.
+
 ## Corrections
 
 Optional `flags` describe open questions, not confirmed errors. [Report an issue, add a flag or submit a correction](docs/CONTRIBUTING.md).
