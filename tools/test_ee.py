@@ -17,6 +17,25 @@ class EstonianGovernmentTest(unittest.TestCase):
             self.assertEqual(previous['end_date'], current['start_date'])
         self.assertIsNone(rows[-1]['end_date'])
 
+    def test_estonian_coverage(self):
+        changes = {
+            39: ['1996-12-01', '1996-12-09'],
+            45: ['2009-05-21'],
+            51: ['2022-06-03'],
+            54: ['2025-03-11'],
+        }
+        for number in range(35, 55):
+            with self.subTest(cabinet=number):
+                periods = CABINETS[f'ee:government:{number}']['coalitions']
+                self.assertEqual([p['start_date'] for p in periods[1:]], changes.get(number, []))
+                for period in periods:
+                    for partner in period['partners']:
+                        self.assertEqual('party_id' in partner, number >= 41)
+        self.assertEqual([p['name'] for p in CABINETS['ee:government:51']['coalitions'][1]['partners']],
+                         ['Eesti Reformierakond'])
+        self.assertEqual({p['party_id'] for p in CABINETS['ee:government:54']['coalitions'][1]['partners']},
+                         {'ee:reg:80043147', 'ee:reg:80551335'})
+
     def test_coalitions(self):
         for key, row in CABINETS.items():
             if 'coalitions' not in row:

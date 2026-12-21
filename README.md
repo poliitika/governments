@@ -16,9 +16,11 @@ Cabinets 35–54 took office from 1992 onward, including the transitional cabine
 
 ## Governing partners
 
-The optional `coalitions` array records the full set of governing partners at cabinet entry and each subsequent change. A one-party government has one partner; absence of `coalitions` means no verified history here. A reshuffle or a new agreement with unchanged partners does not start a new period.
+The optional `coalitions` array records the full set of governing partners at cabinet entry and each subsequent change. A single partner may represent one party or a historical bloc. Absence of `coalitions` means no verified history here. A reshuffle or a new agreement with unchanged partners does not start a new period.
 
 Each period starts on `start_date` and runs up to, but not including, the next period's start or the cabinet handover. For an open cabinet, the snapshot says nothing beyond `retrieved_on`. Use `partners[].name` for the historical label and `party_id`, when present, for a [legal entity](https://github.com/poliitika/parties). A missing ID does not imply a modern successor. Order has no political meaning. Participation does not establish a parliamentary majority or any individual's membership.
+
+The Estonian snapshot covers 20 cabinets and 25 periods. Cabinets 35–40 use historical labels only; 41–54 link to registry entries. See `flags` for the uncertain 1994 and 1996 transitions. [Look up the partners on a given date](docs/USAGE.md#look-up-partners-by-date-working-snapshot).
 
 Run `python3 -B -m unittest discover -s tools` to check dates, sources and partner changes. The party link check runs when `parties` is checked out alongside this repository.
 

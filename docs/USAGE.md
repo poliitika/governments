@@ -47,6 +47,21 @@ data = json.loads(Path('data/ee.json').read_text(encoding='utf-8'))
 print(data['governments']['ee:government:54']['start_date'])
 ```
 
+The pinned `v0.1.0` release contains cabinet dates only. The optional `coalitions` field is available in the working snapshot, not in that release. Do not mix a newer snapshot with the old checksum.
+
+## Look up partners by date (working snapshot)
+
+Use the most recent applicable cabinet and coalition start, not the agreement signing date. A missing result means unknown, not an empty coalition. Read the cabinet's `flags` before interpreting disputed dates.
+
+```js
+const { governments, retrieved_on } = require('./data/ee.json');
+const date = '2024-07-23';
+const cabinet = Object.values(governments).find(g =>
+  g.start_date <= date && date <= retrieved_on && (!g.end_date || date < g.end_date));
+const period = cabinet?.coalitions?.filter(p => p.start_date <= date).pop();
+console.log(period?.partners.map(p => p.name) ?? null);
+```
+
 ## Upgrades
 
 Check the [version policy](https://github.com/poliitika/.github/blob/main/docs/RELEASES.md) and changed country codes. A release changing only another country needs no update here. To upgrade, review the matching schema and `flags`, change the pin and checksum, then test and deploy. Roll back by restoring both pins.

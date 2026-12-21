@@ -19,6 +19,17 @@ Preserve period labels. Link only verified legal entities, including deregistere
 - [Mõõdukad and Sotsiaaldemokraatlik Erakond](https://ariregister.rik.ee/est/company/80052459) and [Eestimaa Rahvaliit and EKRE](https://ariregister.rik.ee/est/company/80040344) each share a registration code within their own pair.
 - [Isamaaliit](https://ariregister.rik.ee/est/company/80039766) and [Res Publica](https://ariregister.rik.ee/est/company/80131035) are distinct from [Isamaa ja Res Publica Liit, later Isamaa](https://ariregister.rik.ee/est/company/80243584), registered in 2006. Do not backfill the latter ID.
 
+## Estonian evidence and conventions
+
+For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused). Cabinet 54 began under the [2024 agreement](https://valitsus.ee/en/coalition-agreement-2024-2027). For cabinets 35–40 retain historical labels without inferring registration codes. The 1994 formation of Reformierakond does not prove that it took over ELDP's role in cabinet 37. In 38–40 group the factions from the Koonderakond ja Maarahva Ühendus list as one bloc (KMÜ), not one legal party. For cabinet 41 the [parliamentary debate](https://stenogrammid.riigikogu.ee/et/199903221500) clarifies the archive's shorthand *Isamaa* as *Isamaaliit*.
+
+| Cabinet | Effective changes within the cabinet |
+| --- | --- |
+| 39 | [Parliamentary statistics, pp. 250–252](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250): Reformierakond participation ended 1996-12-01. The text separately identifies the Arengupartei faction's involvement. Use 1996-12-09 (oath), not 1996-12-04 (appointment), for its representation. The political agreement date remains uncertain. For cabinet 40 the same source explicitly identifies the KMÜ factions as partners; a retained portfolio alone does not establish a continuing faction agreement. |
+| 45 | The archive dates SDE's exit to 2009-05-21; the [XI Riigikogu overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/xi-riigikogu-koosseis/ulevaade/) confirms the two continuing partners. |
+| 51 | [Dismissal on 2022-06-03](https://president.ee/uudised/vabariigi-president-vabastas-peaministri-ettepanekul-ametist-keskerakonna-ministrid) left [Reformierakond governing alone](https://valitsus.ee/en/news/reform-party-government-resigns) until cabinet 52 took office. |
+| 54 | [Dismissal on 2025-03-11](https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit) ended SDE representation. The [later ministerial oath](https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse) confirms the two governing parties and the unchanged cabinet number. |
+
 ## Submitting a fix
 
 Open an issue with the ID and evidence, or commit a correction on a branch and open a pull request. Cite the source and check date. Check both records if a handover changes. Remove only resolved flags, omitting `flags` when empty. A note alone does not change `retrieved_on`.

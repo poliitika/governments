@@ -3,9 +3,41 @@
   "sources": [
     "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
     "https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis",
-    "https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/"
+    "https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/",
+    "https://ariregister.rik.ee/est/political_party",
+    "https://stenogrammid.riigikogu.ee/et/199210221000",
+    "https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/",
+    "https://stenogrammid.riigikogu.ee/et/199504051400",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250",
+    "https://stenogrammid.riigikogu.ee/et/199510261000",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251",
+    "https://stenogrammid.riigikogu.ee/et/199612041400",
+    "https://stenogrammid.riigikogu.ee/et/199703121400",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=252",
+    "https://stenogrammid.riigikogu.ee/et/199903221500",
+    "https://ariregister.rik.ee/est/company/80039766",
+    "https://ariregister.rik.ee/est/company/80043147",
+    "https://ariregister.rik.ee/est/company/80052459",
+    "https://stenogrammid.riigikogu.ee/et/200201221000",
+    "https://ariregister.rik.ee/est/company/80053370",
+    "https://ariregister.rik.ee/est/company/80131035",
+    "https://ariregister.rik.ee/est/company/80040344",
+    "https://ariregister.rik.ee/est/company/80243584",
+    "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/xi-riigikogu-koosseis/ulevaade/",
+    "https://stenogrammid.riigikogu.ee/et/201611231400",
+    "https://valitsus.ee/en/news/today-marks-first-year-government-coalition-centre-party-isamaa-and-conservative-peoples-party",
+    "https://valitsus.ee/sites/default/files/documents/2021-01/2021_Ref-KE-koalitsioonileping.pdf",
+    "https://president.ee/uudised/vabariigi-president-vabastas-peaministri-ettepanekul-ametist-keskerakonna-ministrid",
+    "https://valitsus.ee/en/news/reform-party-government-resigns",
+    "https://valitsus.ee/sites/default/files/documents/2022-07/Koalitsioonileping_2022.pdf",
+    "https://valitsus.ee/en/coalition-agreement-2023-2027",
+    "https://ariregister.rik.ee/est/company/80551335",
+    "https://valitsus.ee/en/coalition-agreement-2024-2027",
+    "https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit",
+    "https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse",
+    "https://valitsus.ee/en/coalition-agreement-between-estonian-reform-party-and-eesti-200"
   ],
-  "retrieved_on": "2026-12-17",
+  "retrieved_on": "2026-12-21",
   "governments": {
     "ee:government:35": {
       "start_date": "1992-01-30",
@@ -16,75 +48,514 @@
           "comment": "The archive reports 668 days, but its dates span 267 days inclusive. We retain the dates, which match the adjacent handovers, pending clarification of the duration.",
           "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
         }
+      ],
+      "coalitions": [
+        {
+          "start_date": "1992-01-30",
+          "partners": [
+            {
+              "name": "Rahvarinne"
+            },
+            {
+              "name": "Koonderakond"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
       ]
     },
     "ee:government:36": {
       "start_date": "1992-10-22",
-      "end_date": "1994-11-08"
+      "end_date": "1994-11-08",
+      "coalitions": [
+        {
+          "start_date": "1992-10-22",
+          "partners": [
+            {
+              "name": "Isamaa"
+            },
+            {
+              "name": "ERSP"
+            },
+            {
+              "name": "Mõõdukad"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199210221000"
+          ]
+        }
+      ]
     },
     "ee:government:37": {
       "start_date": "1994-11-08",
-      "end_date": "1995-04-17"
+      "end_date": "1995-04-17",
+      "coalitions": [
+        {
+          "start_date": "1994-11-08",
+          "partners": [
+            {
+              "name": "Mõõdukad"
+            },
+            {
+              "name": "Isamaa"
+            },
+            {
+              "name": "ERSP"
+            },
+            {
+              "name": "VKRE"
+            },
+            {
+              "name": "ELDP"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ],
+      "flags": [
+        {
+          "field": "coalitions",
+          "checked_on": "2026-12-21",
+          "comment": "The archive lists ELDP at entry. The founding of Eesti Reformierakond on 13 November 1994 does not establish a transfer of coalition participation. No such change has been verified.",
+          "source": "https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/"
+        }
+      ]
     },
     "ee:government:38": {
       "start_date": "1995-04-17",
-      "end_date": "1995-11-06"
+      "end_date": "1995-11-06",
+      "coalitions": [
+        {
+          "start_date": "1995-04-17",
+          "partners": [
+            {
+              "name": "Koonderakond ja Maarahva Ühendus"
+            },
+            {
+              "name": "Keskerakond"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199504051400",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250"
+          ]
+        }
+      ]
     },
     "ee:government:39": {
       "start_date": "1995-11-06",
-      "end_date": "1997-03-17"
+      "end_date": "1997-03-17",
+      "coalitions": [
+        {
+          "start_date": "1995-11-06",
+          "partners": [
+            {
+              "name": "Koonderakond ja Maarahva Ühendus"
+            },
+            {
+              "name": "Eesti Reformierakond"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199510261000",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250"
+          ]
+        },
+        {
+          "start_date": "1996-12-01",
+          "partners": [
+            {
+              "name": "Koonderakond ja Maarahva Ühendus"
+            }
+          ],
+          "sources": [
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251",
+            "https://stenogrammid.riigikogu.ee/et/199612041400"
+          ]
+        },
+        {
+          "start_date": "1996-12-09",
+          "partners": [
+            {
+              "name": "Koonderakond ja Maarahva Ühendus"
+            },
+            {
+              "name": "Arengupartei fraktsioon"
+            }
+          ],
+          "sources": [
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251"
+          ]
+        }
+      ],
+      "flags": [
+        {
+          "field": "coalitions",
+          "checked_on": "2026-12-21",
+          "comment": "The parliamentary volume dates the end of Reformierakond participation to 1 December 1996 and records the involvement of the Arengupartei faction. We use its representative's oath on 9 December, not the appointment on 4 December. The precise start of political cooperation is not established.",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251"
+        }
+      ]
     },
     "ee:government:40": {
       "start_date": "1997-03-17",
-      "end_date": "1999-03-25"
+      "end_date": "1999-03-25",
+      "coalitions": [
+        {
+          "start_date": "1997-03-17",
+          "partners": [
+            {
+              "name": "Koonderakond ja Maarahva Ühendus"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199703121400",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=252"
+          ]
+        }
+      ]
     },
     "ee:government:41": {
       "start_date": "1999-03-25",
-      "end_date": "2002-01-28"
+      "end_date": "2002-01-28",
+      "coalitions": [
+        {
+          "start_date": "1999-03-25",
+          "partners": [
+            {
+              "name": "Isamaaliit",
+              "party_id": "ee:reg:80039766"
+            },
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Mõõdukad",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199903221500"
+          ]
+        }
+      ]
     },
     "ee:government:42": {
       "start_date": "2002-01-28",
-      "end_date": "2003-04-10"
+      "end_date": "2003-04-10",
+      "coalitions": [
+        {
+          "start_date": "2002-01-28",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Eesti Keskerakond",
+              "party_id": "ee:reg:80053370"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/200201221000"
+          ]
+        }
+      ]
     },
     "ee:government:43": {
       "start_date": "2003-04-10",
-      "end_date": "2005-04-13"
+      "end_date": "2005-04-13",
+      "coalitions": [
+        {
+          "start_date": "2003-04-10",
+          "partners": [
+            {
+              "name": "Ühendus Vabariigi Eest - Res Publica",
+              "party_id": "ee:reg:80131035"
+            },
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Eestimaa Rahvaliit",
+              "party_id": "ee:reg:80040344"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ]
     },
     "ee:government:44": {
       "start_date": "2005-04-13",
-      "end_date": "2007-04-05"
+      "end_date": "2007-04-05",
+      "coalitions": [
+        {
+          "start_date": "2005-04-13",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Eesti Keskerakond",
+              "party_id": "ee:reg:80053370"
+            },
+            {
+              "name": "Eestimaa Rahvaliit",
+              "party_id": "ee:reg:80040344"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ]
     },
     "ee:government:45": {
       "start_date": "2007-04-05",
-      "end_date": "2011-04-06"
+      "end_date": "2011-04-06",
+      "coalitions": [
+        {
+          "start_date": "2007-04-05",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "party_id": "ee:reg:80243584"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        },
+        {
+          "start_date": "2009-05-21",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "party_id": "ee:reg:80243584"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/xi-riigikogu-koosseis/ulevaade/"
+          ]
+        }
+      ]
     },
     "ee:government:46": {
       "start_date": "2011-04-06",
-      "end_date": "2014-03-26"
+      "end_date": "2014-03-26",
+      "coalitions": [
+        {
+          "start_date": "2011-04-06",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "party_id": "ee:reg:80243584"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ]
     },
     "ee:government:47": {
       "start_date": "2014-03-26",
-      "end_date": "2015-04-09"
+      "end_date": "2015-04-09",
+      "coalitions": [
+        {
+          "start_date": "2014-03-26",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ]
     },
     "ee:government:48": {
       "start_date": "2015-04-09",
-      "end_date": "2016-11-23"
+      "end_date": "2016-11-23",
+      "coalitions": [
+        {
+          "start_date": "2015-04-09",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            },
+            {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "party_id": "ee:reg:80243584"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+          ]
+        }
+      ]
     },
     "ee:government:49": {
       "start_date": "2016-11-23",
-      "end_date": "2019-04-29"
+      "end_date": "2019-04-29",
+      "coalitions": [
+        {
+          "start_date": "2016-11-23",
+          "partners": [
+            {
+              "name": "Eesti Keskerakond",
+              "party_id": "ee:reg:80053370"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            },
+            {
+              "name": "Erakond Isamaa ja Res Publica Liit",
+              "party_id": "ee:reg:80243584"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/201611231400"
+          ]
+        }
+      ]
     },
     "ee:government:50": {
       "start_date": "2019-04-29",
-      "end_date": "2021-01-26"
+      "end_date": "2021-01-26",
+      "coalitions": [
+        {
+          "start_date": "2019-04-29",
+          "partners": [
+            {
+              "name": "Eesti Keskerakond",
+              "party_id": "ee:reg:80053370"
+            },
+            {
+              "name": "Isamaa Erakond",
+              "party_id": "ee:reg:80243584"
+            },
+            {
+              "name": "Eesti Konservatiivne Rahvaerakond",
+              "party_id": "ee:reg:80040344"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://valitsus.ee/en/news/today-marks-first-year-government-coalition-centre-party-isamaa-and-conservative-peoples-party"
+          ]
+        }
+      ]
     },
     "ee:government:51": {
       "start_date": "2021-01-26",
-      "end_date": "2022-07-18"
+      "end_date": "2022-07-18",
+      "coalitions": [
+        {
+          "start_date": "2021-01-26",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Eesti Keskerakond",
+              "party_id": "ee:reg:80053370"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://valitsus.ee/sites/default/files/documents/2021-01/2021_Ref-KE-koalitsioonileping.pdf"
+          ]
+        },
+        {
+          "start_date": "2022-06-03",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            }
+          ],
+          "sources": [
+            "https://president.ee/uudised/vabariigi-president-vabastas-peaministri-ettepanekul-ametist-keskerakonna-ministrid",
+            "https://valitsus.ee/en/news/reform-party-government-resigns"
+          ]
+        }
+      ]
     },
     "ee:government:52": {
       "start_date": "2022-07-18",
-      "end_date": "2023-04-17"
+      "end_date": "2023-04-17",
+      "coalitions": [
+        {
+          "start_date": "2022-07-18",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Isamaa Erakond",
+              "party_id": "ee:reg:80243584"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://valitsus.ee/sites/default/files/documents/2022-07/Koalitsioonileping_2022.pdf"
+          ]
+        }
+      ]
     },
     "ee:government:53": {
       "start_date": "2023-04-17",
@@ -95,11 +566,76 @@
           "comment": "The archive reports 454 days, but its dates span 464 days inclusive. We retain the dates, which match the adjacent handovers, pending clarification of the duration.",
           "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
         }
+      ],
+      "coalitions": [
+        {
+          "start_date": "2023-04-17",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Eesti 200",
+              "party_id": "ee:reg:80551335"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://valitsus.ee/en/coalition-agreement-2023-2027"
+          ]
+        }
       ]
     },
     "ee:government:54": {
       "start_date": "2024-07-23",
-      "end_date": null
+      "end_date": null,
+      "coalitions": [
+        {
+          "start_date": "2024-07-23",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Eesti 200",
+              "party_id": "ee:reg:80551335"
+            },
+            {
+              "name": "Sotsiaaldemokraatlik Erakond",
+              "party_id": "ee:reg:80052459"
+            }
+          ],
+          "sources": [
+            "https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/",
+            "https://valitsus.ee/en/coalition-agreement-2024-2027"
+          ]
+        },
+        {
+          "start_date": "2025-03-11",
+          "partners": [
+            {
+              "name": "Eesti Reformierakond",
+              "party_id": "ee:reg:80043147"
+            },
+            {
+              "name": "Erakond Eesti 200",
+              "party_id": "ee:reg:80551335"
+            }
+          ],
+          "sources": [
+            "https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis",
+            "https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit",
+            "https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse",
+            "https://valitsus.ee/en/coalition-agreement-between-estonian-reform-party-and-eesti-200"
+          ]
+        }
+      ]
     }
   }
 }
