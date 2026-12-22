@@ -62,10 +62,18 @@ For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archi
 
 | Cabinet | Effective changes within the cabinet |
 | --- | --- |
-| 39 | [Parliamentary statistics, pp. 250–252](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250): Reformierakond participation ended 1996-12-01. The text separately identifies the Arengupartei faction's involvement. Use 1996-12-09 (oath), not 1996-12-04 (appointment), for its representation. The political agreement date remains uncertain. For cabinet 40 the same source explicitly identifies the KMÜ factions as partners; a retained portfolio alone does not establish a continuing faction agreement. |
+| 39 | See [Cabinet 39 and Arengupartei](#cabinet-39-and-arengupartei) for the December boundaries and the evidence on faction participation. |
 | 45 | The archive dates SDE's exit to 2009-05-21; the [XI Riigikogu overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/xi-riigikogu-koosseis/ulevaade/) confirms the two continuing partners. |
 | 51 | [Dismissal on 2022-06-03](https://president.ee/uudised/vabariigi-president-vabastas-peaministri-ettepanekul-ametist-keskerakonna-ministrid) left [Reformierakond governing alone](https://valitsus.ee/en/news/reform-party-government-resigns) until cabinet 52 took office. |
 | 54 | [Dismissal on 2025-03-11](https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit) ended SDE representation. The [later ministerial oath](https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse) confirms the two governing parties and the unchanged cabinet number. |
+
+### Cabinet 39 and Arengupartei
+
+The Riigikogu statistical review dates the end of Reformierakond's coalition participation to **1 December 1996**. By 28 November, *Sõnumileht* reported that Koonderakond had opted for a KMÜ minority government. Koonderakond and Arengupartei already had a bilateral cooperation agreement covering parliamentary activity. [Riigikogu statistical review, pp. 250–251](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250) · [Sõnumileht, 28 November, p. 1](https://dea.digar.ee/?a=d&d=sonumilehtsl19961128.2.2) · [Eesti Päevaleht, 20 November, p. 3](https://dea.digar.ee/?a=d&d=eestipaevaleht19961120.2.8.4)
+
+The review records **4 December** as the appointment date and **9 December** as the oath date for the Arengupartei-affiliated minister. It describes involvement by the Arengupartei faction. *Sõnumileht* describes the appointment as being in a personal capacity and still treats Arengupartei as a cooperation partner in its 9 December coverage. The snapshot retains the faction label from the review and uses the oath date as its boundary. Whether the faction formally joined the coalition, and when any decision took effect, remain unverified. [Riigikogu statistical review, p. 251](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251) · [VIII Riigikogu, 9 December, item 2](https://stenogrammid.riigikogu.ee/et/199612091500) · [Sõnumileht, 3 December, p. 1](https://dea.digar.ee/?a=d&d=sonumilehtsl19961203.2.2) · [9 December, pp. 1–2](https://dea.digar.ee/?a=d&d=sonumilehtsl19961209.2.2)
+
+Cabinet 40 was appointed on 15 March 1997 and took the oath on 17 March. The review identifies the KMÜ factions as its coalition partners and separately records the continued presence of an Arengupartei-affiliated minister. [Riigikogu statistical review, pp. 251–252](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251) · [VIII Riigikogu, 17 March, item 1](https://stenogrammid.riigikogu.ee/et/199703171500)
 
 ## Submitting a fix
 

@@ -12,6 +12,11 @@
     "https://stenogrammid.riigikogu.ee/et/199510261000",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251",
     "https://stenogrammid.riigikogu.ee/et/199612041400",
+    "https://dea.digar.ee/?a=d&d=sonumilehtsl19961128.2.2",
+    "https://stenogrammid.riigikogu.ee/et/199612091500",
+    "https://dea.digar.ee/?a=d&d=eestipaevaleht19961120.2.8.4",
+    "https://dea.digar.ee/?a=d&d=sonumilehtsl19961203.2.2",
+    "https://dea.digar.ee/?a=d&d=sonumilehtsl19961209.2.2",
     "https://stenogrammid.riigikogu.ee/et/199703121400",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=252",
     "https://stenogrammid.riigikogu.ee/et/199903221500",
@@ -327,7 +332,8 @@
           "sources": [
             "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250",
             "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251",
-            "https://stenogrammid.riigikogu.ee/et/199612041400"
+            "https://stenogrammid.riigikogu.ee/et/199612041400",
+            "https://dea.digar.ee/?a=d&d=sonumilehtsl19961128.2.2"
           ]
         },
         {
@@ -341,15 +347,19 @@
             }
           ],
           "sources": [
-            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251"
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251",
+            "https://stenogrammid.riigikogu.ee/et/199612091500",
+            "https://dea.digar.ee/?a=d&d=eestipaevaleht19961120.2.8.4",
+            "https://dea.digar.ee/?a=d&d=sonumilehtsl19961203.2.2",
+            "https://dea.digar.ee/?a=d&d=sonumilehtsl19961209.2.2"
           ]
         }
       ],
       "flags": [
         {
           "field": "coalitions",
-          "checked_on": "2026-12-21",
-          "comment": "The parliamentary volume dates the end of Reformierakond participation to 1 December 1996 and records the involvement of the Arengupartei faction. We use its representative's oath on 9 December, not the appointment on 4 December. The precise start of political cooperation is not established.",
+          "checked_on": "2026-12-22",
+          "comment": "The Riigikogu review ends Reformierakond participation on 1 December 1996 and describes Arengupartei faction involvement. The snapshot uses the ministerial oath on 9 December as its boundary. Contemporary press describes the appointment in an individual capacity and earlier parliamentary cooperation with Koonderakond. Formal faction participation and any accession date remain unverified.",
           "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=251"
         }
       ]
