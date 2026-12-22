@@ -12,7 +12,7 @@ PARTIES = ROOT.parent / 'parties/data/ee.json'
 class EstonianGovernmentTest(unittest.TestCase):
     def test_handovers(self):
         prewar = [number for number in range(1, 28) if number != 6]
-        modern = list(range(35, 55))
+        modern = list(range(34, 55))
         self.assertEqual(set(CABINETS), {f'ee:government:{number}' for number in prewar + modern})
         for series in (prewar, modern):
             rows = [CABINETS[f'ee:government:{number}'] for number in series]
@@ -22,6 +22,12 @@ class EstonianGovernmentTest(unittest.TestCase):
         self.assertEqual(CABINETS['ee:government:1']['start_date'], '1918-02-24')
         self.assertEqual(CABINETS['ee:government:27']['end_date'], '1940-06-21')
         self.assertIsNone(CABINETS['ee:government:54']['end_date'])
+
+    def test_cabinet_34_working_dates(self):
+        cabinet = CABINETS['ee:government:34']
+        self.assertEqual(cabinet['start_date'], '1990-04-13')
+        self.assertEqual(cabinet['end_date'], '1992-01-30')
+        self.assertEqual([flag['field'] for flag in cabinet['flags']], ['start_date'])
 
     def test_estonian_coverage(self):
         changes = {

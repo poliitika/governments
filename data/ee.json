@@ -39,7 +39,12 @@
     "https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2",
     "https://dea.digar.ee/?a=is&oid=paevalehtew19200731&type=staticpdf#page=2",
     "https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4",
-    "https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7"
+    "https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7",
+    "https://stenogrammid.riigikogu.ee/et/199004031600",
+    "https://www.riigikogu.ee/wp-content/uploads/2015/02/Eesti_NSV_Eesti_Vabariigi_Ulemnoukogu_XII_koosseis_29.03.199029.09.19921.pdf#page=239",
+    "https://dea.digar.ee/?a=d&d=paevaleht19900414.2.12",
+    "https://dea.digar.ee/?a=d&d=rahvahaal19900414.2.4",
+    "https://stenogrammid.riigikogu.ee/et/199201301000"
   ],
   "retrieved_on": "2026-12-22",
   "governments": {
@@ -162,6 +167,18 @@
     "ee:government:27": {
       "start_date": "1939-10-12",
       "end_date": "1940-06-21"
+    },
+    "ee:government:34": {
+      "start_date": "1990-04-13",
+      "end_date": "1992-01-30",
+      "flags": [
+        {
+          "field": "start_date",
+          "checked_on": "2026-12-22",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+          "comment": "13 April 1990 is the first documented collective sitting and the working start date for this record. The archive starts the term on 3 April, when the Supreme Council appointed the head of government, and prints 639 days for dates 667 elapsed days apart. The Council appointed ministers in stages from 10 April to 7 May. The cabinet's legal accession date remains unverified."
+        }
+      ]
     },
     "ee:government:35": {
       "start_date": "1992-01-30",
