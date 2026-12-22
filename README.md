@@ -8,7 +8,9 @@
 
 [Estonian snapshot](data/ee.json) · [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [Current cabinet](https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis)
 
-The working snapshot contains 53 Estonian cabinets, numbered 1–54 with cabinet 6 omitted. The ID suffix is the official cabinet number, as in `ee:government:54`. Cabinet 6 received the Constituent Assembly's approval on 28 July 1920 and resigned in the same sitting. The series follows the handover from cabinet 5 to cabinet 7 on 30 July. [28 July sitting](https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2) · [30 July sitting](https://dea.digar.ee/?a=is&oid=paevalehtew19200731&type=staticpdf#page=2)
+The working snapshot contains 53 Estonian cabinets, numbered 1–54 with cabinet 6 omitted. The ID suffix is the official cabinet number, as in `ee:government:54`.
+
+The Constituent Assembly approved cabinet 6 on 28 July 1920, and the 29 July proceedings record communications about its withdrawal. The snapshot records the 30 July handover from cabinet 5 to cabinet 7. A separate period of executive authority for cabinet 6 remains unverified. [29 July proceedings, cols. 1469–1470](https://www.digar.ee/arhiiv/et/download/22850#page=19) · [July 1920 handover](docs/CONTRIBUTING.md#july-1920-handover)
 
 - `start_date` ordinarily records entry into office. Cabinet 54 took the oath on 23 July 2024. [Riigikogu oath announcement](https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/)
 - The snapshot has a gap from cabinet 27's end on 21 June 1940 to cabinet 28's appointment on 18 September 1944. Cabinet 28's pledge date remains unverified. Its last documented domestic sitting was on 22 September 1944, and its archive interval ends with numbered succession on 12 January 1953. [Source note for cabinets 28–33](docs/CONTRIBUTING.md#cabinet-28-and-constitutional-continuity)

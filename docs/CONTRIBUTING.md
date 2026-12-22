@@ -4,12 +4,22 @@ Find the cabinet ID in `data/<country_code>.json`. Appointment, oath and reshuff
 
 | Estonian records | Evidence |
 | --- | --- |
-| Cabinets 1–27 and 35–53: IDs, `start_date`, `end_date` | Use the numbered sections and dates in office. Cross-check adjacent handovers. Cabinet 6 resigned during the sitting that approved it. [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [28 July 1920 sitting](https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2) |
+| Cabinets 1–27 and 35–53: IDs, `start_date`, `end_date` | Use the numbered sections and dates in office. Cross-check adjacent handovers. The snapshot omits cabinet 6 and records the 30 July 1920 handover from cabinet 5 to cabinet 7. [Government Office archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [July 1920 handover](#july-1920-handover) |
 | Cabinet 10 entry and cabinet 15 handover | See [Interwar appointments](#interwar-appointments) for the parliamentary and gazette records behind the date flags. |
 | Cabinet 54: ID and open term | [Current cabinet](https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis) at `retrieved_on`. This page changes over time. |
 | Cabinet 54: `start_date` | [Riigikogu oath announcement](https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/) |
 
 Cabinets `ee:government:35` and `ee:government:53` in the [snapshot](../data/ee.json) show record-wide `flags`: the source's duration conflicts with the dates, but neither date alone is known to be wrong. Use `field: "start_date"` or `field: "end_date"` only for a specific date. Each flag needs a nonblank English `comment` and `checked_on` (`YYYY-MM-DD`, last evidence check). An HTTPS `source` is required.
+
+## July 1920 handover
+
+The temporary governance order of 4 June 1919 governed the Constituent Assembly’s choice of cabinet. The July sittings preceded publication of the Constitution’s implementation act on 9 August. [Temporary order, §§ 18–19, p. 347](https://dea.digar.ee/?a=is&oid=AKriigiteataja19190709&type=staticpdf#page=3) · [Implementation act, art. 244, §§ 1, 5](https://dea.digar.ee/?a=d&d=AKriigiteataja19200809.2.4)
+
+- **28 July 1920.** The Constituent Assembly approved cabinet 6. The **28–18** division in protocol 151 (32) was on a preceding procedural question. For cabinet approval, *Päevaleht* of 29 July reported **18 for and 5 against**, with abstentions. A communication dated 28 July and read into the next sitting’s record recalled **18 for and 3 against**. The opposing tally remains unresolved. [Protocol 151, cols. 1399–1400](https://www.digar.ee/arhiiv/et/download/22849#page=2) · [Cols. 1401–1402](https://www.digar.ee/arhiiv/et/download/22849#page=3) · [Päevaleht, 29 July](https://dea.digar.ee/?a=d&d=paevalehtew19200729.2.4) · [Protocol 152, cols. 1469–1470](https://www.digar.ee/arhiiv/et/download/22850#page=19)
+- **29 July 1920.** Protocol 152 (33) records communications dated 29 and 28 July concerning the withdrawal and assumption of duties. Contemporary press accounts describe cabinet 6 declining to take office and cabinet 5 continuing pending a successor. The precise timing and formal acceptance of the withdrawal remain unverified. [Protocol 152, cols. 1469–1470](https://www.digar.ee/arhiiv/et/download/22850#page=19) · [Päevaleht, 29 July](https://dea.digar.ee/?a=d&d=paevalehtew19200729.2.4) · [Postimees, 30 July](https://dea.digar.ee/?a=d&d=postimeesew19200730.2.3)
+- **30 July 1920.** The Assembly elected cabinet 7 by a visible majority. Protocol 153 (34) records **34–24** on an earlier motion. The gazette published the cabinet’s composition on 6 August and dated its election to 30 July. The exact transfer time remains unverified. [Protocol 153, cols. 1483–1484](https://www.digar.ee/arhiiv/et/download/22851#page=2) · [Cols. 1485–1486](https://www.digar.ee/arhiiv/et/download/22851#page=3) · [Päevaleht, 31 July](https://dea.digar.ee/?a=d&d=paevalehtew19200731.2.3) · [Riigi Teataja nos. 111–112, p. 884, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200806&type=staticpdf#page=4)
+
+The Government Office archive dates cabinet 6 to **28–30 July** and lists cabinet 5 through **30 July**, so the entries overlap. The records above leave a separate period of exercised authority for cabinet 6 unverified. [Government Office archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
 
 ## Interwar appointments
 
