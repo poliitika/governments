@@ -47,6 +47,19 @@ On 23 January 1992 the outgoing government announced its resignation and the Sup
 
 The government archive records cabinet 34 on both sides of the Supreme Council's 20 August 1991 decision restoring Estonian independence. Its dates for the parallel government in exile, cabinet 33, run from 20 June 1990 to 7 October 1992. The Riigikogu heard the exile government's announcement that it was ending its activity on 7 October. Keep that event separate from the domestic handover in January. [Supreme Council, 20 August 1991, third sitting, item 3](https://stenogrammid.riigikogu.ee/et/199108201800) · [Government archive, cabinets 33–35](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [VII Riigikogu, 7 October 1992, item 5](https://stenogrammid.riigikogu.ee/et/199210071000)
 
+## Archive durations for cabinets 35 and 53
+
+The archive prints the durations below alongside the dates used in the snapshot. Its counting method for either figure remains unverified. [Government Office archive, cabinets 35 and 53](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
+
+| Cabinet | Archive dates | Printed days | Elapsed days, end excluded | Days including both dates |
+| --- | --- | ---: | ---: | ---: |
+| 35 | 1992-01-30 to 1992-10-22 | 668 | 266 | 267 |
+| 53 | 2023-04-17 to 2024-07-23 | 454 | 463 | 464 |
+
+Cabinet 35's appointment on **30 January 1992** is recorded in the Supreme Council proceedings and cited in its statistical compendium (RT 1992, 4/5, 63). A separate gazette copy and a collective entry oath remain unverified. The VII Riigikogu recorded the cabinet's resignation on **5 October**. Presidential Decision No. 1 appointed cabinet 36 on **21 October** (RT 1992, 51, 638), and its oath on **22 October** marks the handover. [Supreme Council, 30 January, item 4](https://stenogrammid.riigikogu.ee/et/199201301000) · [Supreme Council statistical compendium, p. 241](https://www.riigikogu.ee/wp-content/uploads/2015/02/Eesti_NSV_Eesti_Vabariigi_Ulemnoukogu_XII_koosseis_29.03.199029.09.19921.pdf#page=241) · [VII Riigikogu, 5 October, item 7](https://stenogrammid.riigikogu.ee/et/199210051100) · [Riigikogu statistical review, p. 247](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=247) · [VII Riigikogu, 22 October, item 3](https://stenogrammid.riigikogu.ee/et/199210221000)
+
+Cabinet 53 took its oath on **17 April 2023**. The later presidential release decision (No. 448) identifies the appointment date as 17 April. A separate copy of the appointment instrument remains unverified. The prime minister submitted the resignation on **15 July 2024**, and cabinet 53 remained in office through the appointment of cabinet 54 on **22 July** by Decision No. 447. Cabinet 54's oath and the release of cabinet 53 under Decision No. 448 mark the **23 July** handover. [XV Riigikogu, 17 April, item 1](https://stenogrammid.riigikogu.ee/et/202304171500) · [ERR, 15 July](https://www.err.ee/1609397191) · [XV Riigikogu, 23 July, item 2](https://stenogrammid.riigikogu.ee/et/202407231000)
+
 ## Coalition changes
 
 Use the effective change in governing partners, not the date of negotiations, a press announcement or a new agreement between unchanged parties. The first period starts with the cabinet. For a party exit, check when its representatives actually left government. Never infer a partner from election results, external parliamentary support or an individual minister's affiliation. Cite each period's evidence in `coalitions[].sources` and the snapshot's `sources`. For a disputed boundary, flag `coalitions` on the cabinet and identify the period and reason in the comment.
