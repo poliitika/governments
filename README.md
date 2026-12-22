@@ -8,10 +8,10 @@
 
 [Estonian snapshot](data/ee.json) · [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [Current cabinet](https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis)
 
-Cabinets 35–54 took office from 1992 onward, including the transitional cabinet 35. The series excludes earlier cabinets and governments in exile. The ID suffix is the official cabinet number, e.g. `ee:government:54`.
+The snapshot covers cabinets in office from February 1918 to June 1940 and cabinets 35–54 from January 1992 onward. The ID suffix is the official cabinet number, e.g. `ee:government:54`. Cabinet 6 received the Constituent Assembly's approval on 28 July 1920 and resigned in the same sitting. The series follows the handover from cabinet 5 to cabinet 7 on 30 July. [28 July sitting](https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2) · [30 July sitting](https://dea.digar.ee/?a=is&oid=paevalehtew19200731&type=staticpdf#page=2)
 
 - `start_date` is entry into office, not the appointment decree. For example, cabinet 54 [took the oath on 23 July 2024](https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/).
-- `end_date` is the handover date and equals the successor's start in this series. The dates do not specify an hour. `null` means no end was known at retrieval.
+- `end_date` is the handover date. It equals the successor's start when both cabinets are covered. The dates do not specify an hour. `null` means no end was known at retrieval.
 - To update, check the archive's `astus ametisse` dates against each successor and verify the latest cabinet separately. Do not copy printed durations: those for cabinets 35 and 53 conflict with their dates. Do not use page modification dates as cabinet dates.
 
 ## Governing partners
@@ -20,7 +20,7 @@ The optional `coalitions` array records the full set of governing partners at ca
 
 Each period starts on `start_date` and runs up to, but not including, the next period's start or the cabinet handover. For an open cabinet, the snapshot says nothing beyond `retrieved_on`. Use `partners[].name` for the historical label and `party_id`, when present, for a [legal entity](https://github.com/poliitika/parties). A missing ID does not imply a modern successor. Order has no political meaning. Participation does not establish a parliamentary majority or any individual's membership.
 
-The Estonian snapshot covers 20 cabinets and 25 periods. Cabinets 35–40 use historical labels only; 41–54 link to registry entries. See `flags` for the uncertain 1994 and 1996 transitions. [Look up the partners on a given date](docs/USAGE.md#look-up-partners-by-date-working-snapshot).
+The Estonian snapshot records 25 coalition periods for cabinets 35–54. Cabinets 35–40 use historical labels. Cabinets 41–54 link to registry entries. See `flags` for the uncertain 1994 and 1996 transitions. [Look up the partners on a given date](docs/USAGE.md#look-up-partners-by-date-working-snapshot).
 
 Run `python3 -B -m unittest discover -s tools` to check dates, sources and partner changes. The party link check runs when `parties` is checked out alongside this repository.
 

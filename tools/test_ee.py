@@ -11,11 +11,17 @@ PARTIES = ROOT.parent / 'parties/data/ee.json'
 
 class EstonianGovernmentTest(unittest.TestCase):
     def test_handovers(self):
-        rows = sorted(CABINETS.values(), key=lambda row: row['start_date'])
-        for previous, current in zip(rows, rows[1:]):
-            self.assertLess(previous['start_date'], previous['end_date'])
-            self.assertEqual(previous['end_date'], current['start_date'])
-        self.assertIsNone(rows[-1]['end_date'])
+        prewar = [number for number in range(1, 28) if number != 6]
+        modern = list(range(35, 55))
+        self.assertEqual(set(CABINETS), {f'ee:government:{number}' for number in prewar + modern})
+        for series in (prewar, modern):
+            rows = [CABINETS[f'ee:government:{number}'] for number in series]
+            for previous, current in zip(rows, rows[1:]):
+                self.assertLess(previous['start_date'], previous['end_date'])
+                self.assertEqual(previous['end_date'], current['start_date'])
+        self.assertEqual(CABINETS['ee:government:1']['start_date'], '1918-02-24')
+        self.assertEqual(CABINETS['ee:government:27']['end_date'], '1940-06-21')
+        self.assertIsNone(CABINETS['ee:government:54']['end_date'])
 
     def test_estonian_coverage(self):
         changes = {

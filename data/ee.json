@@ -35,10 +35,134 @@
     "https://valitsus.ee/en/coalition-agreement-2024-2027",
     "https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit",
     "https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse",
-    "https://valitsus.ee/en/coalition-agreement-between-estonian-reform-party-and-eesti-200"
+    "https://valitsus.ee/en/coalition-agreement-between-estonian-reform-party-and-eesti-200",
+    "https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2",
+    "https://dea.digar.ee/?a=is&oid=paevalehtew19200731&type=staticpdf#page=2",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4",
+    "https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7"
   ],
-  "retrieved_on": "2026-12-21",
+  "retrieved_on": "2026-12-22",
   "governments": {
+    "ee:government:1": {
+      "start_date": "1918-02-24",
+      "end_date": "1918-11-12"
+    },
+    "ee:government:2": {
+      "start_date": "1918-11-12",
+      "end_date": "1918-11-27"
+    },
+    "ee:government:3": {
+      "start_date": "1918-11-27",
+      "end_date": "1919-05-08"
+    },
+    "ee:government:4": {
+      "start_date": "1919-05-08",
+      "end_date": "1919-10-18"
+    },
+    "ee:government:5": {
+      "start_date": "1919-10-18",
+      "end_date": "1920-07-30"
+    },
+    "ee:government:7": {
+      "start_date": "1920-07-30",
+      "end_date": "1920-10-26"
+    },
+    "ee:government:8": {
+      "start_date": "1920-10-26",
+      "end_date": "1921-01-25"
+    },
+    "ee:government:9": {
+      "start_date": "1921-01-25",
+      "end_date": "1922-11-21"
+    },
+    "ee:government:10": {
+      "start_date": "1922-11-21",
+      "end_date": "1923-08-02",
+      "flags": [
+        {
+          "field": "start_date",
+          "checked_on": "2026-12-22",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+          "comment": "The government archive prints 21 October 1922. The Riigikogu appointment published in Riigi Teataja on 24 November gives 21 November 1922."
+        }
+      ]
+    },
+    "ee:government:11": {
+      "start_date": "1923-08-02",
+      "end_date": "1924-03-26"
+    },
+    "ee:government:12": {
+      "start_date": "1924-03-26",
+      "end_date": "1924-12-16"
+    },
+    "ee:government:13": {
+      "start_date": "1924-12-16",
+      "end_date": "1925-12-15"
+    },
+    "ee:government:14": {
+      "start_date": "1925-12-15",
+      "end_date": "1926-07-23"
+    },
+    "ee:government:15": {
+      "start_date": "1926-07-23",
+      "end_date": "1927-03-04",
+      "flags": [
+        {
+          "field": "end_date",
+          "checked_on": "2026-12-22",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+          "comment": "The government archive prints 4 March 1928. Postimees of 5 March 1927 reports the election of cabinet 16 on the previous day."
+        }
+      ]
+    },
+    "ee:government:16": {
+      "start_date": "1927-03-04",
+      "end_date": "1927-12-09"
+    },
+    "ee:government:17": {
+      "start_date": "1927-12-09",
+      "end_date": "1928-12-04"
+    },
+    "ee:government:18": {
+      "start_date": "1928-12-04",
+      "end_date": "1929-07-09"
+    },
+    "ee:government:19": {
+      "start_date": "1929-07-09",
+      "end_date": "1931-02-12"
+    },
+    "ee:government:20": {
+      "start_date": "1931-02-12",
+      "end_date": "1932-02-19"
+    },
+    "ee:government:21": {
+      "start_date": "1932-02-19",
+      "end_date": "1932-07-19"
+    },
+    "ee:government:22": {
+      "start_date": "1932-07-19",
+      "end_date": "1932-11-01"
+    },
+    "ee:government:23": {
+      "start_date": "1932-11-01",
+      "end_date": "1933-05-18"
+    },
+    "ee:government:24": {
+      "start_date": "1933-05-18",
+      "end_date": "1933-10-21"
+    },
+    "ee:government:25": {
+      "start_date": "1933-10-21",
+      "end_date": "1938-05-09"
+    },
+    "ee:government:26": {
+      "start_date": "1938-05-09",
+      "end_date": "1939-10-12"
+    },
+    "ee:government:27": {
+      "start_date": "1939-10-12",
+      "end_date": "1940-06-21"
+    },
     "ee:government:35": {
       "start_date": "1992-01-30",
       "end_date": "1992-10-22",

@@ -4,7 +4,8 @@ Find the cabinet ID in `data/<country_code>.json`. Appointment, oath and reshuff
 
 | Estonian records | Evidence |
 | --- | --- |
-| Cabinets 35–53: IDs, `start_date`, `end_date` | [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused), numbered sections and dates in office. Cross-check adjacent handovers. |
+| Cabinets 1–27 and 35–53: IDs, `start_date`, `end_date` | Use the numbered sections and dates in office. Cross-check adjacent handovers. Cabinet 6 resigned during the sitting that approved it. [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [28 July 1920 sitting](https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2) |
+| Cabinet 10 entry and cabinet 15 handover | Use 21 November 1922 and 4 March 1927, respectively. See the date flags for the conflicting archive entries. [Riigi Teataja, 24 November 1922, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4) · [Postimees, 5 March 1927, PDF p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7) |
 | Cabinet 54: ID and open term | [Current cabinet](https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis) at `retrieved_on`. This page changes over time. |
 | Cabinet 54: `start_date` | [Riigikogu oath announcement](https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/) |
 
