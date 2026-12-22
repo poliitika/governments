@@ -1,6 +1,6 @@
 # Use governments in production
 
-**Quick start:** from this repository's root, try any example below with `data/ee.json`. Expected output: `2024-07-23`.
+**Quick start:** from this repository's root, try one of the three language examples with `data/ee.json` to print `2024-07-23`.
 
 ## Pin a country snapshot
 
@@ -47,20 +47,23 @@ data = json.loads(Path('data/ee.json').read_text(encoding='utf-8'))
 print(data['governments']['ee:government:54']['start_date'])
 ```
 
-The pinned `v0.1.0` release contains cabinet dates only. The optional `coalitions` field is available in the working snapshot, not in that release. Do not mix a newer snapshot with the old checksum.
+The pinned `v0.1.0` release contains cabinet dates only. The optional `coalitions` and `in_exile` fields are available in the working snapshot. Do not mix a newer snapshot with the old checksum.
 
 ## Look up partners by date (working snapshot)
 
-Use the most recent applicable cabinet and coalition start, not the agreement signing date. A missing result means unknown, not an empty coalition. Read the cabinet's `flags` before interpreting disputed dates.
+The domestic lookup skips records with `in_exile: true`. Older rows without `in_exile` remain eligible. It includes the cabinet's start and `retrieved_on` and excludes a recorded cabinet end date. Within the cabinet, it uses the latest coalition period that starts on or before the requested date. A `null` result means the snapshot has no verified domestic partner data for that date. Read the cabinet's `flags` before interpreting disputed dates.
 
 ```js
 const { governments, retrieved_on } = require('./data/ee.json');
-const date = '2024-07-23';
+const date = '1992-06-01';
 const cabinet = Object.values(governments).find(g =>
-  g.start_date <= date && date <= retrieved_on && (!g.end_date || date < g.end_date));
+  g.in_exile !== true && g.start_date <= date && date <= retrieved_on &&
+  (!g.end_date || date < g.end_date));
 const period = cabinet?.coalitions?.filter(p => p.start_date <= date).pop();
 console.log(period?.partners.map(p => p.name) ?? null);
 ```
+
+The example returns `['Rahvarinne', 'Koonderakond']` for cabinet 35 during its overlap with cabinet 33.
 
 ## Upgrades
 

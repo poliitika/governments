@@ -44,7 +44,14 @@
     "https://www.riigikogu.ee/wp-content/uploads/2015/02/Eesti_NSV_Eesti_Vabariigi_Ulemnoukogu_XII_koosseis_29.03.199029.09.19921.pdf#page=239",
     "https://dea.digar.ee/?a=d&d=paevaleht19900414.2.12",
     "https://dea.digar.ee/?a=d&d=rahvahaal19900414.2.4",
-    "https://stenogrammid.riigikogu.ee/et/199201301000"
+    "https://stenogrammid.riigikogu.ee/et/199201301000",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19440920&type=staticpdf#page=1",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=8",
+    "https://riigikantselei.ee/node/3396",
+    "https://riigikantselei.ee/node/3006",
+    "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused#30-valitsuse-liikme",
+    "https://ais.ra.ee/et/description-unit/view?id=111701789413",
+    "https://stenogrammid.riigikogu.ee/et/199210071000"
   ],
   "retrieved_on": "2026-12-22",
   "governments": {
@@ -777,6 +784,57 @@
           ]
         }
       ]
+    },
+    "ee:government:28": {
+      "start_date": "1944-09-18",
+      "end_date": "1953-01-12",
+      "flags": [
+        {
+          "field": "start_date",
+          "checked_on": "2026-12-22",
+          "source": "https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=8",
+          "comment": "Presidential Order No. 1 appointed the cabinet in Estonia on 18 September 1944. Section 51 of the Constitution tied entry into office to a solemn pledge. The date of the pledge remains unverified."
+        },
+        {
+          "field": "end_date",
+          "checked_on": "2026-12-22",
+          "source": "https://riigikantselei.ee/node/3006",
+          "comment": "The archive ends this interval on 12 January 1953, when cabinet 29 was appointed as the first formal government in exile. The extent of cabinet 28's collective activity after its last documented domestic sitting at Põgari-Sassi on 22 September 1944 remains unverified."
+        }
+      ]
+    },
+    "ee:government:29": {
+      "start_date": "1953-01-12",
+      "end_date": "1962-01-01",
+      "in_exile": true
+    },
+    "ee:government:30": {
+      "start_date": "1962-01-01",
+      "end_date": "1963-03-29",
+      "in_exile": true,
+      "flags": [
+        {
+          "field": "end_date",
+          "checked_on": "2026-12-22",
+          "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused#30-valitsuse-liikme",
+          "comment": "The archive ends cabinet 30 on 29 March 1963, when its head assumed presidential duties, and starts cabinet 31 on 1 March 1964. It lists an interim deputy prime minister from 2 April 1963. The National Archives inventory for orders on assuming presidential duties begins on 30 March 1963. The cabinet handover and the status of the interval remain unverified."
+        }
+      ]
+    },
+    "ee:government:31": {
+      "start_date": "1964-03-01",
+      "end_date": "1971-05-08",
+      "in_exile": true
+    },
+    "ee:government:32": {
+      "start_date": "1971-05-08",
+      "end_date": "1990-06-20",
+      "in_exile": true
+    },
+    "ee:government:33": {
+      "start_date": "1990-06-20",
+      "end_date": "1992-10-07",
+      "in_exile": true
     }
   }
 }

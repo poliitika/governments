@@ -13,7 +13,7 @@ class EstonianGovernmentTest(unittest.TestCase):
     def test_handovers(self):
         prewar = [number for number in range(1, 28) if number != 6]
         modern = list(range(34, 55))
-        self.assertEqual(set(CABINETS), {f'ee:government:{number}' for number in prewar + modern})
+        self.assertEqual(set(CABINETS), {f'ee:government:{number}' for number in range(1, 55) if number != 6})
         for series in (prewar, modern):
             rows = [CABINETS[f'ee:government:{number}'] for number in series]
             for previous, current in zip(rows, rows[1:]):
@@ -22,6 +22,45 @@ class EstonianGovernmentTest(unittest.TestCase):
         self.assertEqual(CABINETS['ee:government:1']['start_date'], '1918-02-24')
         self.assertEqual(CABINETS['ee:government:27']['end_date'], '1940-06-21')
         self.assertIsNone(CABINETS['ee:government:54']['end_date'])
+
+    def test_archive_dates(self):
+        dates = [
+            ('1944-09-18', '1953-01-12'),
+            ('1953-01-12', '1962-01-01'),
+            ('1962-01-01', '1963-03-29'),
+            ('1964-03-01', '1971-05-08'),
+            ('1971-05-08', '1990-06-20'),
+            ('1990-06-20', '1992-10-07'),
+        ]
+        for number, (start, end) in enumerate(dates, 28):
+            with self.subTest(cabinet=number):
+                row = CABINETS[f'ee:government:{number}']
+                self.assertEqual((row['start_date'], row['end_date']), (start, end))
+        self.assertEqual({key: row['in_exile'] for key, row in CABINETS.items() if 'in_exile' in row},
+                         {f'ee:government:{number}': True for number in range(29, 34)})
+
+    def test_archive_gap_and_overlaps(self):
+        # Preserve the first match for callers that use snapshot order.
+        matches_by_date = {
+            '1963-03-28': [30],
+            '1963-03-29': [],
+            '1963-04-02': [],
+            '1964-02-29': [],
+            '1964-03-01': [31],
+            '1990-04-12': [32],
+            '1990-04-13': [34, 32],
+            '1990-06-19': [34, 32],
+            '1990-06-20': [34, 33],
+            '1992-01-29': [34, 33],
+            '1992-01-30': [35, 33],
+            '1992-10-06': [35, 33],
+            '1992-10-07': [35],
+        }
+        for day, numbers in matches_by_date.items():
+            with self.subTest(day=day):
+                matches = [key for key, row in CABINETS.items()
+                           if row['start_date'] <= day and (row['end_date'] is None or day < row['end_date'])]
+                self.assertEqual(matches, [f'ee:government:{number}' for number in numbers])
 
     def test_cabinet_34_working_dates(self):
         cabinet = CABINETS['ee:government:34']

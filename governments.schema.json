@@ -20,6 +20,10 @@
         "additionalProperties": false,
         "required": ["start_date", "end_date"],
         "properties": {
+          "in_exile": {
+            "const": true,
+            "description": "True for a cabinet formally constituted in exile. Omit otherwise."
+          },
           "flags": {
             "type": "array",
             "description": "Open questions about this record. Omit field for a record-wide concern.",
@@ -65,8 +69,8 @@
               }
             }
           },
-          "start_date": {"type": "string", "format": "date"},
-          "end_date": {"type": ["string", "null"], "format": "date", "description": "Handover date. Null if no end was known at the time of collection."}
+          "start_date": {"type": "string", "format": "date", "description": "Entry into office, appointment or another documented start. Included in date lookups."},
+          "end_date": {"type": ["string", "null"], "format": "date", "description": "Handover, cessation or end of the documented interval. Excluded in date lookups. Null if no end was known at retrieval."}
         }
       }
     }
