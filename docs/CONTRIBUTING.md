@@ -58,7 +58,7 @@ Preserve period labels. Link only verified legal entities, including deregistere
 
 ## Estonian evidence and conventions
 
-For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused). Cabinet 54 began under the [2024 agreement](https://valitsus.ee/en/coalition-agreement-2024-2027). For cabinets 35–40 retain historical labels without inferring registration codes. The 1994 formation of Reformierakond does not prove that it took over ELDP's role in cabinet 37. In 38–40 group the factions from the Koonderakond ja Maarahva Ühendus list as one bloc (KMÜ), not one legal party. For cabinet 41 the [parliamentary debate](https://stenogrammid.riigikogu.ee/et/199903221500) clarifies the archive's shorthand *Isamaa* as *Isamaaliit*.
+For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused). Cabinet 54 began under the [2024 agreement](https://valitsus.ee/en/coalition-agreement-2024-2027). For cabinets 35–40 retain historical labels without inferring registration codes. In 38–40 group the factions from the Koonderakond ja Maarahva Ühendus list as one bloc (KMÜ), not one legal party. For cabinet 41 the [parliamentary debate](https://stenogrammid.riigikogu.ee/et/199903221500) clarifies the archive's shorthand *Isamaa* as *Isamaaliit*.
 
 | Cabinet | Effective changes within the cabinet |
 | --- | --- |
@@ -66,6 +66,14 @@ For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archi
 | 45 | The archive dates SDE's exit to 2009-05-21; the [XI Riigikogu overview](https://www.riigikogu.ee/tutvustus-ja-ajalugu/riigikogu-ajalugu/xi-riigikogu-koosseis/ulevaade/) confirms the two continuing partners. |
 | 51 | [Dismissal on 2022-06-03](https://president.ee/uudised/vabariigi-president-vabastas-peaministri-ettepanekul-ametist-keskerakonna-ministrid) left [Reformierakond governing alone](https://valitsus.ee/en/news/reform-party-government-resigns) until cabinet 52 took office. |
 | 54 | [Dismissal on 2025-03-11](https://president.ee/uudised/president-alar-karis-vabastas-ametist-neli-ministrit) ended SDE representation. The [later ministerial oath](https://valitsus.ee/uudised/uued-ministrid-astusid-ametisse) confirms the two governing parties and the unchanged cabinet number. |
+
+### Cabinet 37 and the ELDP–Reformierakond merger
+
+The VII Riigikogu authorized government formation on **27 October 1994** by 63 votes to 1, with 15 abstentions. Presidential Decision No. 416 appointed the cabinet on **4 November**, and the Riigikogu recorded the oath on **8 November**. The snapshot uses the Government Office archive's term of 8 November 1994 to 17 April 1995. [VII Riigikogu, 27 October, item 2](https://stenogrammid.riigikogu.ee/et/199410271000) · [VII Riigikogu, 8 November, item 2](https://stenogrammid.riigikogu.ee/et/199411081000) · [Riigikogu statistical review, p. 248](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=248) · [Government Office archive, cabinet 37](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
+
+The archive lists **Mõõdukad, Isamaa, ERSP, VKRE and ELDP**. The Riigikogu statistical review records ELDP ministerial affiliation and Liberal faction representation and disputes the classification of cabinet 37 as a coalition government. The snapshot retains the archive's five labels and flags that difference. [Government Office archive, cabinet 37](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [Riigikogu statistical review, p. 249](https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=249)
+
+Reformierakond was founded on **13 November 1994**. The 19 November issue of *Eesti Sõnumid* reports that the parties signed a merger decision on **18 November**. The Riigikogu's faction history dates Reformierakond's parliamentary representation from the March 1995 election. Any transfer of ELDP's governing role to Reformierakond during cabinet 37 remains unverified. [Eesti Sõnumid, 14 November, p. 1](https://dea.digar.ee/?a=d&d=eestisonumid19941114.2.5) · [19 November, p. 1](https://dea.digar.ee/?a=d&d=eestisonumid19941119.2.4) · [Riigikogu faction history](https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/)
 
 ### Cabinet 39 and Arengupartei
 

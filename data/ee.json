@@ -6,7 +6,13 @@
     "https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/",
     "https://ariregister.rik.ee/est/political_party",
     "https://stenogrammid.riigikogu.ee/et/199210221000",
+    "https://stenogrammid.riigikogu.ee/et/199410271000",
+    "https://stenogrammid.riigikogu.ee/et/199411081000",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=248",
+    "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=249",
     "https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/",
+    "https://dea.digar.ee/?a=d&d=eestisonumid19941114.2.5",
+    "https://dea.digar.ee/?a=d&d=eestisonumid19941119.2.4",
     "https://stenogrammid.riigikogu.ee/et/199504051400",
     "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=250",
     "https://stenogrammid.riigikogu.ee/et/199510261000",
@@ -267,16 +273,23 @@
             }
           ],
           "sources": [
-            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused"
+            "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
+            "https://stenogrammid.riigikogu.ee/et/199410271000",
+            "https://stenogrammid.riigikogu.ee/et/199411081000",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=248",
+            "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=249",
+            "https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/",
+            "https://dea.digar.ee/?a=d&d=eestisonumid19941114.2.5",
+            "https://dea.digar.ee/?a=d&d=eestisonumid19941119.2.4"
           ]
         }
       ],
       "flags": [
         {
           "field": "coalitions",
-          "checked_on": "2026-12-21",
-          "comment": "The archive lists ELDP at entry. The founding of Eesti Reformierakond on 13 November 1994 does not establish a transfer of coalition participation. No such change has been verified.",
-          "source": "https://www.riigikogu.ee/riigikogu/fraktsioonid/eesti-reformierakonna-fraktsioon/tutvustus/"
+          "checked_on": "2026-12-22",
+          "comment": "The Government Office archive lists Mõõdukad, Isamaa, ERSP, VKRE and ELDP. The Riigikogu review records ELDP ministerial affiliation and Liberal faction representation and disputes the coalition classification. Reformierakond was founded on 13 November 1994, and contemporary press reports a party merger decision signed on 18 November. A transfer of ELDP's governing role and any effective date remain unverified.",
+          "source": "https://www.riigikogu.ee/wp-content/uploads/2014/11/VII_VIII_IXstatistikakogumik.pdf#page=249"
         }
       ]
     },
