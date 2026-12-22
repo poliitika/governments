@@ -33,3 +33,7 @@ For cabinets 35–53 start with *Valitsuskoalitsiooni moodustasid* in the [archi
 ## Submitting a fix
 
 Open an issue with the ID and evidence, or commit a correction on a branch and open a pull request. Cite the source and check date. Check both records if a handover changes. Remove only resolved flags, omitting `flags` when empty. A note alone does not change `retrieved_on`.
+
+## Licensing
+
+By contributing, you agree to license your original work under [MITNC-1.0](../LICENSE). For third-party material, verify redistribution rights, cite the source and preserve its license and required notices.
