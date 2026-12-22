@@ -17,6 +17,22 @@ Presidential Order No. 1 appointed cabinet 28 on 18 September 1944. The State Ch
 
 The numbered government archive dates cabinet 28 from 18 September 1944 to 12 January 1953. On the latter date it starts cabinet 29, the first formal government in exile. That boundary records numbered succession. The extent of cabinet 28's collective activity after its last domestic sitting remains unverified. [Government archive, cabinets 28–29](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [State Chancellery, governments in exile](https://riigikantselei.ee/node/3006) · [Exile government submissions, ERA.4969.1.5](https://ais.ra.ee/et/description-unit/view?id=111701789416)
 
+The Government Office archive gives these dates for the five cabinets in exile. [Government archive, cabinets 29–33](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
+
+| Cabinet | Archive start | Archive end |
+| --- | --- | --- |
+| 29 | 1953-01-12 | 1962-01-01 |
+| 30 | 1962-01-01 | 1963-03-29 |
+| 31 | 1964-03-01 | 1971-05-08 |
+| 32 | 1971-05-08 | 1990-06-20 |
+| 33 | 1990-06-20 | 1992-10-07 |
+
+The archive ends cabinet 30 on 29 March 1963, when its head assumed presidential duties, and starts cabinet 31 on 1 March 1964. The National Archives inventory for orders on assuming presidential duties begins on 30 March 1963. The cabinet handover and the status of the interval remain unverified. [Government archive, cabinets 30–31](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [National Archives, ERA.4969.1.4](https://ais.ra.ee/et/description-unit/view?id=111701789413)
+
+Cabinet 32 overlaps cabinet 34 from 13 April to 20 June 1990 using the snapshot's dates, or from 3 April using the archive's start for cabinet 34. Cabinet 33 overlaps cabinet 34 from 20 June 1990 to 30 January 1992 and cabinet 35 from 30 January to 7 October 1992. On 7 October the Riigikogu heard the announcement ending the exile government's activity. Cabinet 35 continued until the domestic handover on 22 October. [Government archive, cabinets 32–36](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [Domestic snapshot](../data/ee.json) · [VII Riigikogu, 7 October 1992, item 5](https://stenogrammid.riigikogu.ee/et/199210071000)
+
+These intervals are documented here because the current date lookup selects the first matching cabinet. Adding overlapping exile records to the snapshot could hide cabinet 35's governing partners, depending on record order. [Lookup by date](USAGE.md#look-up-partners-by-date-working-snapshot)
+
 ## Cabinet 34 and the restoration of independence
 
 Cabinet 34 uses 13 April 1990 as its working `start_date`. Two contemporary reports date the first collective sitting to that day. *Päevaleht* reports that ten confirmed ministers allowed the cabinet to begin work. This convention applies only to cabinet 34. Its legal accession date as a body remains unverified. [Päevaleht, 14 April 1990, p. 1](https://dea.digar.ee/?a=d&d=paevaleht19900414.2.12) · [Rahva Hääl, 14 April 1990, p. 1](https://dea.digar.ee/?a=d&d=rahvahaal19900414.2.4)
