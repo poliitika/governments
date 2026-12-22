@@ -5,11 +5,19 @@ Find the cabinet ID in `data/<country_code>.json`. Appointment, oath and reshuff
 | Estonian records | Evidence |
 | --- | --- |
 | Cabinets 1–27 and 35–53: IDs, `start_date`, `end_date` | Use the numbered sections and dates in office. Cross-check adjacent handovers. Cabinet 6 resigned during the sitting that approved it. [Government archive](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [28 July 1920 sitting](https://dea.digar.ee/?a=is&oid=tallinnateataja19200729&type=staticpdf#page=2) |
-| Cabinet 10 entry and cabinet 15 handover | Use 21 November 1922 and 4 March 1927, respectively. See the date flags for the conflicting archive entries. [Riigi Teataja, 24 November 1922, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4) · [Postimees, 5 March 1927, PDF p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7) |
+| Cabinet 10 entry and cabinet 15 handover | See [Interwar appointments](#interwar-appointments) for the parliamentary and gazette records behind the date flags. |
 | Cabinet 54: ID and open term | [Current cabinet](https://valitsus.ee/peaminister-ministrid/valitsuse-koosseis) at `retrieved_on`. This page changes over time. |
 | Cabinet 54: `start_date` | [Riigikogu oath announcement](https://www.riigikogu.ee/pressiteated/valitsus-andis-riigikogu-ees-ametivande-3/) |
 
 Cabinets `ee:government:35` and `ee:government:53` in the [snapshot](../data/ee.json) show record-wide `flags`: the source's duration conflicts with the dates, but neither date alone is known to be wrong. Use `field: "start_date"` or `field: "end_date"` only for a specific date. Each flag needs a nonblank English `comment` and `checked_on` (`YYYY-MM-DD`, last evidence check). An HTTPS `source` is required.
+
+## Interwar appointments
+
+Section 59 of the 1920 Constitution assigned appointment and release of the government to the Riigikogu. [Riigi Teataja no. 113/114, 9 August 1920, art. 243, PDF p. 4](https://dea.digar.ee/?a=is&oid=AKriigiteataja19200809&type=staticpdf#page=4)
+
+The I Riigikogu appointed cabinet 10 on **21 November 1922** by **35 votes to 21**. The notice published on **24 November** gives the same appointment date. The Government Office archive prints **21 October 1922**. [I Riigikogu, protocol 171 (29), item 4, cols. 1075–1076](https://www.digar.ee/arhiiv/et/download/112003#page=4) · [Riigi Teataja no. 143, printed p. 712](https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4) · [Government Office archive, cabinet 10](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
+
+The III Riigikogu recorded cabinet 15's decision to leave office on **22 February 1927**. It appointed cabinet 16 on **4 March 1927** by **51 votes to 35**. *Postimees* reported the appointment on **5 March**, and the official gazette published the 4 March decision on **11 March**. The Government Office archive prints **4 March 1928** for cabinet 15's end and **4 March 1927** for cabinet 16's entry. A separate release instrument, collective oath, and time of administrative transfer remain unverified. [III Riigikogu, protocol 45 (11), cols. 501–502](https://www.digar.ee/arhiiv/et/download/115663#page=19) · [Protocol 50 (16), item 1, cols. 707–708](https://www.digar.ee/arhiiv/et/download/115668#page=2) · [Postimees, 5 March, p. 7](https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7) · [Riigi Teataja no. 22, art. 111, printed p. 320](https://dea.digar.ee/?a=is&oid=AKriigiteataja19270311&type=staticpdf#page=20) · [Government Office archive, cabinets 15–16](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused)
 
 ## Cabinet 28 and constitutional continuity
 

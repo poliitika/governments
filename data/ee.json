@@ -55,6 +55,11 @@
     "https://dea.digar.ee/?a=is&oid=paevalehtew19200731&type=staticpdf#page=2",
     "https://dea.digar.ee/?a=is&oid=AKriigiteataja19221124&type=staticpdf#page=4",
     "https://dea.digar.ee/?a=is&oid=postimeesew19270305&type=staticpdf#page=7",
+    "https://www.digar.ee/arhiiv/et/download/112003#page=4",
+    "https://www.digar.ee/arhiiv/et/download/115663#page=19",
+    "https://www.digar.ee/arhiiv/et/download/115668#page=2",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19270311&type=staticpdf#page=20",
+    "https://dea.digar.ee/?a=is&oid=AKriigiteataja19200809&type=staticpdf#page=4",
     "https://stenogrammid.riigikogu.ee/et/199004031600",
     "https://www.riigikogu.ee/wp-content/uploads/2015/02/Eesti_NSV_Eesti_Vabariigi_Ulemnoukogu_XII_koosseis_29.03.199029.09.19921.pdf#page=239",
     "https://dea.digar.ee/?a=d&d=paevaleht19900414.2.12",
@@ -110,7 +115,7 @@
           "field": "start_date",
           "checked_on": "2026-12-22",
           "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
-          "comment": "The government archive prints 21 October 1922. The Riigikogu appointment published in Riigi Teataja on 24 November gives 21 November 1922."
+          "comment": "The government archive prints 21 October 1922. I Riigikogu protocol 171 (29), item 4, records the appointment on 21 November 1922. The notice published in Riigi Teataja no. 143 on 24 November gives the same appointment date."
         }
       ]
     },
@@ -138,7 +143,7 @@
           "field": "end_date",
           "checked_on": "2026-12-22",
           "source": "https://valitsus.ee/peaminister-ministrid/varasemad-valitsused",
-          "comment": "The government archive prints 4 March 1928. Postimees of 5 March 1927 reports the election of cabinet 16 on the previous day."
+          "comment": "The government archive prints 4 March 1928. III Riigikogu protocol 50 (16), item 1, records cabinet 16's appointment on 4 March 1927. The decision published as article 111 in Riigi Teataja no. 22 on 11 March gives the same appointment date."
         }
       ]
     },
