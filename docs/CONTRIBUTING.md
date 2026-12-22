@@ -11,6 +11,12 @@ Find the cabinet ID in `data/<country_code>.json`. Appointment, oath and reshuff
 
 Cabinets `ee:government:35` and `ee:government:53` in the [snapshot](../data/ee.json) show record-wide `flags`: the source's duration conflicts with the dates, but neither date alone is known to be wrong. Use `field: "start_date"` or `field: "end_date"` only for a specific date. Each flag needs a nonblank English `comment` and `checked_on` (`YYYY-MM-DD`, last evidence check). An HTTPS `source` is required.
 
+## Cabinet 28 and constitutional continuity
+
+Presidential Order No. 1 appointed cabinet 28 on 18 September 1944. The State Chancellery dates its Tallinn meetings to 19–21 September, and the last documented domestic sitting took place at Põgari-Sassi on 22 September. Section 51 of the Constitution provided for entry into office upon a solemn pledge. The gazette records appointment. A September pledge date remains unverified. [Appointment order, Riigi Teataja, 20 September 1944](https://dea.digar.ee/?a=is&oid=AKriigiteataja19440920&type=staticpdf#page=1) · [Constitution, §§ 46 and 50–51](https://dea.digar.ee/?a=is&oid=AKriigiteataja19370903&type=staticpdf#page=7) · [Tallinn meetings](https://riigikantselei.ee/node/1064) · [Põgari-Sassi sitting](https://riigikantselei.ee/node/3396)
+
+The numbered government archive dates cabinet 28 from 18 September 1944 to 12 January 1953. On the latter date it starts cabinet 29, the first formal government in exile. That boundary records numbered succession. The extent of cabinet 28's collective activity after its last domestic sitting remains unverified. [Government archive, cabinets 28–29](https://valitsus.ee/peaminister-ministrid/varasemad-valitsused) · [State Chancellery, governments in exile](https://riigikantselei.ee/node/3006) · [Exile government submissions, ERA.4969.1.5](https://ais.ra.ee/et/description-unit/view?id=111701789416)
+
 ## Cabinet 34 and the restoration of independence
 
 Cabinet 34 uses 13 April 1990 as its working `start_date`. Two contemporary reports date the first collective sitting to that day. *Päevaleht* reports that ten confirmed ministers allowed the cabinet to begin work. This convention applies only to cabinet 34. Its legal accession date as a body remains unverified. [Päevaleht, 14 April 1990, p. 1](https://dea.digar.ee/?a=d&d=paevaleht19900414.2.12) · [Rahva Hääl, 14 April 1990, p. 1](https://dea.digar.ee/?a=d&d=rahvahaal19900414.2.4)
